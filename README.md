@@ -1,1 +1,1 @@
-# test-jules-ai
+Read .jules
